@@ -25,6 +25,13 @@ Resposta: Verifique o arquivo que foi disponibilizado na apresentação e veja s
 ### 4. Qual a expectativa de uso do produto? Quantas pessoas por hora, dia e mês? Horários de pico são previstos/conhecidos?
 
 Resposta: este sistema é utilizado a principio apenas para a gerência, não precisa se preocupar com escalabilidade neste momento do processo.
+Resposta2 (correção do cliente):
+Volumes esperados:
+- On‑prem Microsoft: ~100 (mês1) → concorrência estimada ~5–10 simultâneos; ~2.000 (mês12) → ~20–50; ~10.000 (mês18) → ~200.
+- Linux / Cloud: ~200 (mês1) → ~10–20 simultâneos; ~4.000 (mês12) → ~40–100; ~20.000 (mês18) → ~400.
+- Picos: ocorrências dentro do expediente (8h‑dia); nenhum pico extraordinário previsto hoje.
+
+Sugiro confirmar os requisitos com seu professor de DEVOPs para q  a escalabilidade atenda os requisitos da disciplina
 
 ---
 

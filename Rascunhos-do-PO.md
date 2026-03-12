@@ -1,34 +1,78 @@
 ## Épicos
-- EP1. Ingestão de dados (CSV → sistema)
-- EP2. Processamento e transformação de dados (ETL)
-- EP3. Modelagem e banco de dados
-- EP4.Backend e API
-- EP5. Dashboard e visualização
-- EP6. Infraestrutura e qualidade
-
+- EP1. Configuração da arquitetura do sistema
+- EP2. Importação inicial de dados (CSV → banco)
+- EP3. Modelagem analítica e consultas
+- EP4. Backend e API analítica
+- EP5. Dashboard e visualização de dados
+- EP6. Filtros e exploração analítica
+- EP7. Infraestrutura, testes e documentação
 
 ## User Stories
-| Épico | User Story | Prioridade |
-| EP3 | US09 – Modelar estrutura do banco analítico - Como engenheiro de dados quero definir entidades e relacionamentos para armazenar dados de forma organizada para análise | Alta |
-| EP3 | US10 – Implementar banco PostgreSQL - Como desenvolvedor quero configurar o banco de dados PostgreSQL para armazenar os dados processados do sistema | Alta |
-
-| EP2 | US05 – Limpeza de dados inconsistentes - Como sistema quero remover ou corrigir dados inválidos para garantir qualidade das análises | --- |
-| EP2 | US06 – Padronização de formatos - Como analista de dados quero padronizar datas, valores monetários e identificadores para permitir análise consistente entre diferentes fontes | --- |
-| EP2 | US07 – Consolidação de dados de diferentes tabelas - Como gestor de projetos quero integrar dados de materiais, compras e horas técnicas para ter uma visão consolidada dos custos de cada projeto | --- |
-
-| EP6 | US19 – Configuração do ambiente de desenvolvimento - Como desenvolvedor quero configurar ambiente com Vue, Django e PostgreSQL para padronizar o desenvolvimento do projeto | --- |
-| EP6 | US20 – Documentação da API e arquitetura - Como equipe do projeto quero documentar endpoints e arquitetura do sistema para facilitar manutenção e entendimento da solução | --- |
-| EP6 | US21 – Testes de integração do pipeline de dados - Como equipe quero testar ingestão, processamento e visualização dos dados para garantir funcionamento correto do sistema | --- |
+Épico | User Story | Prioridade
+-- | -- | --
+EP1 | US01 – Setup do backend - Como desenvolvedor quero configurar o backend com Django para centralizar o processamento e exposição dos dados analíticos | Alta
+EP1 | US02 – Setup do frontend - Como desenvolvedor quero configurar o frontend com Vue3 para construir o dashboard analítico do sistema | Alta
+EP1 | US03 – Configuração do banco de dados - Como desenvolvedor quero configurar o PostgreSQL para armazenar os dados consolidados do sistema | Alta
+EP2 | US04 – Estruturar tabelas do banco - Como engenheiro de dados quero criar tabelas para projetos, tarefas, compras, usuários e programas para armazenar os dados provenientes dos CSV | Alta
+EP2 | US05 – Implementar script de importação CSV - Como desenvolvedor quero criar um script para importar os CSV fornecidos pelo cliente para popular o banco de dados com os dados iniciais | Alta
+EP2 | US06 – Tratar inconsistências de dados - Como sistema quero normalizar campos como datas, valores e identificadores para garantir consistência nas análises | Média
+EP2 | US07 – Validar integridade dos dados importados - Como analista de dados quero verificar se os relacionamentos entre projetos, tarefas e compras foram carregados corretamente para garantir confiabilidade nas análises | Média
+EP3 | US08 – Modelar relações entre entidades - Como engenheiro de dados quero relacionar tarefas, projetos, programas e compras para permitir análises multidimensionais | Alta
+EP3 | US09 – Criar consultas agregadas de horas trabalhadas - Como gestor de projeto quero calcular o total de horas trabalhadas por usuário e por projeto para acompanhar o esforço de desenvolvimento | Alta
+EP3 | US10 – Criar consultas agregadas de custos - Como gestor financeiro quero calcular o custo total por projeto com base nas compras realizadas para avaliar o impacto financeiro dos projetos | Alta
+EP4 | US11 – API para horas por usuário - Como frontend quero acessar um endpoint com horas totais por usuário em cada projeto para exibir o gráfico de horas trabalhadas | Alta
+EP4 | US12 – API para horas por projeto - Como frontend quero acessar dados agregados de horas por projeto para exibir gráficos comparativos entre projetos | Alta
+EP4 | US13 – API para custo por projeto - Como frontend quero acessar dados agregados de custo por projeto para exibir gráficos de custo ao longo do tempo | Alta
+EP4 | US14 – API para evolução temporal - Como frontend quero consultar séries temporais de horas e custos para gerar gráficos de evolução temporal | Média
+EP5 | US15 – Gráfico de horas por usuário - Como gestor de projeto quero visualizar um gráfico de barras com horas trabalhadas por usuário para entender a distribuição de esforço da equipe | Alta
+EP5 | US16 – Gráfico de horas por projeto - Como gestor quero visualizar um gráfico de barras com horas trabalhadas por projeto para comparar esforço entre projetos | Alta
+EP5 | US17 – Gráfico multi-linha de evolução de horas - Como gestor quero visualizar a evolução de horas trabalhadas por projeto ao longo do tempo para identificar tendências | Média
+EP5 | US18 – Gráfico multi-linha de evolução de custos - Como gestor financeiro quero visualizar a evolução de custos por projeto ao longo do tempo para acompanhar crescimento de gastos | Média
+EP6 | US19 – Filtro por status de projeto - Como usuário do dashboard quero filtrar os gráficos pelo status do projeto para analisar diferentes cenários | Média
+EP6 | US20 – Atualização dinâmica dos gráficos - Como usuário quero que os gráficos sejam atualizados automaticamente ao aplicar filtros para explorar os dados de forma interativa | Média
+EP7 | US21 – Documentação da arquitetura - Como equipe do projeto quero documentar arquitetura, modelo de dados e endpoints da API para facilitar manutenção e apresentação do sistema | Baixa
+EP7 | US22 – Testes de integração do sistema - Como equipe quero validar ingestão, consultas e visualização dos dados para garantir funcionamento correto da solução | Baixa
 
 ## Sprints
 ### Sprint 1
-- Setup projeto
-- Banco de dados
+Objetivo: importar dados e gerar primeiros gráficos
+- Setup backend
+- Setup frontend
+- Setup banco
+- Estrutura tabelas
 - Importação CSV
+- Modelagem inicial das relações
+- API horas por usuário
+- API horas por projeto
+- Gráfico horas por usuário
+- Gráfico horas por projeto
+
+Entrega esperada:
+
+- Dados carregados no banco
+- API funcionando
+- Dashboard com gráficos de horas
 
 ### Sprint 2
-- Processamento
-- API
+- Tratamento e validação dos dados
+- Consultas agregadas
+- API de custos
+- API séries temporais
+- Gráfico evolução de horas
+- Gráfico evolução de custos
+
+Entrega esperada:
+
+- Gráficos temporais
+- Análise de custos
 
 ### Sprint 3
-- Dashboard e análise
+- Filtros por status
+- Atualização dinâmica dos gráficos
+- Testes
+- Documentação
+
+Entrega esperada:
+- Dashboard interativo
+- Documentação final
+- Validação do sistema

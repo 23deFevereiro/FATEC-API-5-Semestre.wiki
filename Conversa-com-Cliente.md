@@ -25,3 +25,31 @@ Resposta: Verifique o arquivo que foi disponibilizado na apresentação e veja s
 ### 4. Qual a expectativa de uso do produto? Quantas pessoas por hora, dia e mês? Horários de pico são previstos/conhecidos?
 
 Resposta: este sistema é utilizado a principio apenas para a gerência, não precisa se preocupar com escalabilidade neste momento do processo.
+
+---
+
+### 5. Qual a quantidade de horas que cada funcionario trabalha por dia? E qual escala? 5x2?
+
+Resposta: Jornada 8h/dia regime 5x2
+
+### 6. Vimos que temos dados discrepantes, como na tabela "tempo_tarefas" o eng. 1 é responsável pela tarefa_id 86, mas ao olhar "tarefas_projeto", a tarefa de id 86 está associada ao eng. 3. As discrepâncias são esperadas ou foi um erro da base de dados? Como devemos fazer a tratativa desses casos?
+
+---
+
+Resposta: Foi um erro da base de dados, pode associar a tarefa 86 ao eng. 3.... Caso haja outros conflitos, leve sempre em consideração os dados presente em tarefas_projeto.
+
+### 7. Vocês tem alguma estrutura pronta para fazermos deploy do banco em nuvem?
+
+Resposta: Por sermos uma empresa de defesa, nossos dados sensíveis não são hospedados em nuvem pública; toda a infraestrutura de produção e os deploys são feitos em servidores internos e acessíveis apenas via intranet.
+
+---
+
+### 8. A proposta de MVP está muito boa, estes gráficos cobrem bem a pergunta descrita no slide.
+
+Resposta: Sugestões: adicione mais alguns filtros como por exemplo periodo, projeto, fornecedor...
+
+---
+
+### 9. Sobre banco, devemos usar algum específico?
+
+Resposta: Quanto a utilizar algum banco específico, fica a critério da equipe. Na SIATT usamos MySQL/MariaDB, mas não é requisito obrigatório. Sugiro utilizarem o SGBD com o qual estiverem mais familiarizados

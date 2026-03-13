@@ -50,20 +50,23 @@ Entrega esperada:
 
 - Dados carregados no banco
 - API funcionando
-- Dashboard com gráficos de horas
+- Gráfico de Barra — Horas trabalhadas total por usuário no projeto
+- Gráfico de Barra — Horas por projeto
+- Gáfico de Multi-linha — Projeto / tempo (com filtro de status)
+- Gráfico de Multi-linha — Projeto / custo
 
 ### Sprint 2
 - Tratamento e validação dos dados
-- Consultas agregadas
-- API de custos
-- API séries temporais
+- Consultas agregadas por programa
+- APIs para métricas por programa
 - Gráfico evolução de horas
 - Gráfico evolução de custos
 
 Entrega esperada:
 
-- Gráficos temporais
-- Análise de custos
+- Gráfico de Multi-linha — Programa / tempo
+- Gráfico de Multi-linha — Programa / custo
+- Gráfico de Barra — Horas por programa (com filtro de status)
 
 ### Sprint 3
 - Filtros por status
@@ -72,6 +75,8 @@ Entrega esperada:
 - Documentação
 
 Entrega esperada:
-- Dashboard interativo
+- Gráfico: TODO
+- Gráfico: TODO
+- Gráfico: TODO
 - Documentação final
 - Validação do sistema

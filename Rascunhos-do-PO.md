@@ -8,6 +8,7 @@
 - EP7. Infraestrutura, testes e documentação
 
 ## User Stories
+Tirar dos User Stories os requisitos não funcionais (aqueles que a persona não é o usuário)
 Épico | User Story | Prioridade
 -- | -- | --
 EP1 | US01 – Setup do backend - Como desenvolvedor quero configurar o backend com Django para centralizar o processamento e exposição dos dados analíticos | Alta
@@ -32,10 +33,11 @@ EP5 | US19 – Gráfico multi-linha de evolução de custos por projeto - Como g
 EP5 | US20 – Gráfico multi-linha de evolução de horas por programa - Como gestor quero visualizar a evolução de horas trabalhadas por programa ao longo do tempo | Média
 EP5 | US21 – Gráfico multi-linha de evolução de custos por programa - Como gestor financeiro quero visualizar a evolução de custos por programa ao longo do tempo | Média
 EP5 | US22 – Gráfico de barras de horas por programa - Como gestor quero visualizar um gráfico de barras com horas trabalhadas por programa | Média
-EP6 | US23 – Filtro por status de projeto - Como usuário do dashboard quero filtrar os gráficos pelo status do projeto para analisar diferentes cenários | Alta
-EP6 | US24 – Atualização dinâmica dos gráficos - Como usuário quero que os gráficos sejam atualizados automaticamente ao aplicar filtros para explorar os dados de forma interativa | Média
-EP7 | US25 – Documentação da arquitetura - Como equipe do projeto quero documentar arquitetura, modelo de dados e endpoints da API para facilitar manutenção e apresentação do sistema | Baixa
-EP7 | US26 – Testes de integração do sistema - Como equipe quero validar ingestão, consultas e visualização dos dados para garantir funcionamento correto da solução | Baixa
+EP5 | US23 – Gráfico de barras de horas por programa - Como gestor quero visualizar uma tela para navegação dos detalhes de programas, projetos e tarefas | Média
+EP6 | US24 – Filtro por status de projeto - Como usuário do dashboard quero filtrar os gráficos pelo status do projeto para analisar diferentes cenários | Alta
+EP6 | US25 – Atualização dinâmica dos gráficos - Como usuário quero que os gráficos sejam atualizados automaticamente ao aplicar filtros para explorar os dados de forma interativa | Média
+EP7 | US26 – Documentação da arquitetura - Como equipe do projeto quero documentar arquitetura, modelo de dados e endpoints da API para facilitar manutenção e apresentação do sistema | Baixa
+EP7 | US27 – Testes de integração do sistema - Como equipe quero validar ingestão, consultas e visualização dos dados para garantir funcionamento correto da solução | Baixa
 
 ## Sprints
 ### Sprint 1

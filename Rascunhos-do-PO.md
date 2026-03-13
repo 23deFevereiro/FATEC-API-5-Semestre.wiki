@@ -10,46 +10,46 @@
 ## User Stories
 Rank | Prioridade | User Story | Story Points | Sprint
 -- | -- | -- | -- | --
-1 | 🔴 Alta | Como gestor de projeto, quero visualizar um gráfico de barras com horas trabalhadas por usuário para entender a distribuição de esforço da equipe | 8 | 1
-2 | 🔴 Alta | Como gestor, quero visualizar um gráfico de barras com horas trabalhadas por projeto para comparar o esforço entre projetos | 8 | 1
-3 | 🔴 Alta | Como gestor, quero visualizar a evolução de horas trabalhadas por projeto ao longo do tempo em um gráfico multi-linha para acompanhar o progresso das atividades | 13 | 1
-4 | 🔴 Alta | Como gestor financeiro, quero visualizar a evolução de custos por projeto ao longo do tempo em um gráfico multi-linha para acompanhar o crescimento dos gastos | 13 | 1
-5 | 🟡 Média | Como gestor, quero visualizar a evolução de horas trabalhadas por programa ao longo do tempo para acompanhar o esforço agregado em nível estratégico | 8 | 2
-6 | 🟡 Média | Como gestor financeiro, quero visualizar a evolução de custos por programa ao longo do tempo para analisar o comportamento financeiro dos programas | 8 | 2
-7 | 🟡 Média | Como gestor, quero visualizar um gráfico de barras com horas trabalhadas por programa para comparar o esforço entre diferentes programas | 5 | 2
-8 | 🔴 Alta | Como gestor, quero filtrar os gráficos pelo status do projeto para analisar diferentes cenários operacionais | 5 | 1
-9 | 🟡 Média | Como gestor de projeto, quero calcular o total de horas trabalhadas por usuário e por projeto para acompanhar o esforço de desenvolvimento | 8 | 1
-10 | 🟡 Média | Como gestor financeiro, quero calcular o custo total por projeto com base nas compras realizadas para avaliar o impacto financeiro dos projetos | 8 | 1
-11 | 🟡 Média | Como gestor, quero consolidar horas e custos por programa para permitir análises estratégicas entre diferentes programas da organização | 8 | 2
+1 | 🔴 Alta | Como gestor de projeto, quero visualizar um gráfico de barras com horas trabalhadas por usuário para entender a distribuição de esforço da equipe | - | 1
+2 | 🔴 Alta | Como gestor, quero visualizar um gráfico de barras com horas trabalhadas por projeto para comparar o esforço entre projetos | - | 1
+3 | 🔴 Alta | Como gestor, quero visualizar a evolução de horas trabalhadas por projeto ao longo do tempo em um gráfico multi-linha para acompanhar o progresso das atividades | - | 1
+4 | 🔴 Alta | Como gestor financeiro, quero visualizar a evolução de custos por projeto ao longo do tempo em um gráfico multi-linha para acompanhar o crescimento dos gastos | - | 1
+5 | 🔴 Alta | Como gestor, quero filtrar os gráficos pelo status do projeto para analisar diferentes cenários operacionais | - | 1
+6 | 🟡 Média | Como gestor, quero visualizar a evolução de horas trabalhadas por programa ao longo do tempo para acompanhar o esforço agregado em nível estratégico | - | 2
+7 | 🟡 Média | Como gestor financeiro, quero visualizar a evolução de custos por programa ao longo do tempo para analisar o comportamento financeiro dos programas | - | 2
+8 | 🟡 Média | Como gestor, quero visualizar um gráfico de barras com horas trabalhadas por programa para comparar o esforço entre diferentes programas | - | 2
+9 | 🟡 Média | Como gestor de projeto, quero calcular o total de horas trabalhadas por usuário e por projeto para acompanhar o esforço de desenvolvimento | - | 1
+10 | 🟡 Média | Como gestor financeiro, quero calcular o custo total por projeto com base nas compras realizadas para avaliar o impacto financeiro dos projetos | - | 1
+11 | 🟡 Média | Como gestor, quero consolidar horas e custos por programa para permitir análises estratégicas entre diferentes programas da organização | - | 2
 
 ## Technical Stories
 Rank | Prioridade | Task Técnica | Story Points | Sprint
 -- | -- | -- | -- | --
-1 | 🔴 Alta | Configurar projeto backend com Django e estrutura inicial da aplicação | 5 | 1
-2 | 🔴 Alta | Configurar projeto frontend com Vue3 e estrutura base do dashboard | 5 | 1
-3 | 🔴 Alta | Configurar banco de dados PostgreSQL e conexão com o backend | 3 | 1
-4 | 🔴 Alta | Criar estrutura inicial das tabelas no banco de dados para armazenar os dados dos CSV | 5 | 1
-5 | 🔴 Alta | Implementar script de importação dos arquivos CSV para popular o banco de dados | 8 | 1
-6 | 🟡 Média | Implementar tratamento e normalização de dados durante a importação (datas, valores, ids) | 5 | 1
-7 | 🔴 Alta | Modelar relacionamentos entre entidades do banco para permitir consultas analíticas | 5 | 1
-8 | 🔴 Alta | Implementar consultas SQL para cálculo de horas trabalhadas por usuário e projeto | 5 | 1
-9 | 🔴 Alta | Implementar consultas SQL para cálculo de custos por projeto | 5 | 1
-10 | 🔴 Alta | Criar endpoint da API para fornecer dados de horas por usuário | 3 | 1
-11 | 🔴 Alta | Criar endpoint da API para fornecer dados de horas por projeto | 3 | 1
-12 | 🔴 Alta | Criar endpoint da API para séries temporais de horas por projeto | 5 | 1
-13 | 🔴 Alta | Criar endpoint da API para séries temporais de custo por projeto | 5 | 1
-14 | 🔴 Alta | Implementar componentes de gráficos no frontend para visualização das métricas do projeto | 8 | 1
-15 | 🔴 Alta | Implementar filtro por status de projeto nos endpoints da API | 3 | 1
-16 | 🔴 Alta | Integrar filtros de status no frontend e atualizar gráficos dinamicamente | 5 | 1
-17 | 🟡 Média | Implementar consultas agregadas de horas por programa | 5 | 2
-18 | 🟡 Média | Implementar consultas agregadas de custos por programa | 5 | 2
-19 | 🟡 Média | Criar endpoints da API para fornecer métricas agregadas por programa | 3 | 2
-20 | 🟡 Média | Implementar novos gráficos no frontend para visualização de métricas por programa | 5 | 2
-21 | 🟡 Média | Ajustar consultas e endpoints para melhorar performance das análises | 3 | 2
-22 | 🟢 Baixa | Documentar arquitetura do sistema e estrutura do banco de dados | 3 | 3
-23 | 🟢 Baixa | Documentar endpoints da API e fluxo de dados do sistema | 3 | 3
-24 | 🟢 Baixa | Realizar testes de integração entre banco, backend e frontend | 5 | 3
-25 | 🟢 Baixa | Implementar melhorias e novos gráficos analíticos definidos para a Sprint 3 | 8 | 3
+1 | 🔴 Alta | Configurar projeto backend com Django e estrutura inicial da aplicação | - | 1
+2 | 🔴 Alta | Configurar projeto frontend com Vue3 e estrutura base do dashboard | - | 1
+3 | 🔴 Alta | Configurar banco de dados PostgreSQL e conexão com o backend | - | 1
+4 | 🔴 Alta | Criar estrutura inicial das tabelas no banco de dados para armazenar os dados dos CSV | - | 1
+5 | 🔴 Alta | Implementar script de importação dos arquivos CSV para popular o banco de dados | - | 1
+6 | 🟡 Média | Implementar tratamento e normalização de dados durante a importação (datas, valores, ids) | - | 1
+7 | 🔴 Alta | Modelar relacionamentos entre entidades do banco para permitir consultas analíticas | - | 1
+8 | 🔴 Alta | Implementar consultas SQL para cálculo de horas trabalhadas por usuário e projeto | - | 1
+9 | 🔴 Alta | Implementar consultas SQL para cálculo de custos por projeto | - | 1
+10 | 🔴 Alta | Criar endpoint da API para fornecer dados de horas por usuário | - | 1
+11 | 🔴 Alta | Criar endpoint da API para fornecer dados de horas por projeto | - | 1
+12 | 🔴 Alta | Criar endpoint da API para séries temporais de horas por projeto | - | 1
+13 | 🔴 Alta | Criar endpoint da API para séries temporais de custo por projeto | - | 1
+14 | 🔴 Alta | Implementar componentes de gráficos no frontend para visualização das métricas do projeto | - | 1
+15 | 🔴 Alta | Implementar filtro por status de projeto nos endpoints da API | - | 1
+16 | 🔴 Alta | Integrar filtros de status no frontend e atualizar gráficos dinamicamente | - | 1
+17 | 🟡 Média | Implementar consultas agregadas de horas por programa | - | 2
+18 | 🟡 Média | Implementar consultas agregadas de custos por programa | - | 2
+19 | 🟡 Média | Criar endpoints da API para fornecer métricas agregadas por programa | - | 2
+20 | 🟡 Média | Implementar novos gráficos no frontend para visualização de métricas por programa | - | 2
+21 | 🟡 Média | Ajustar consultas e endpoints para melhorar performance das análises | - | 2
+22 | 🟢 Baixa | Documentar arquitetura do sistema e estrutura do banco de dados | - | 3
+23 | 🟢 Baixa | Documentar endpoints da API e fluxo de dados do sistema | - | 3
+24 | 🟢 Baixa | Realizar testes de integração entre banco, backend e frontend | - | 3
+25 | 🟢 Baixa | Implementar melhorias e novos gráficos analíticos definidos para a Sprint 3 | - | 3
 
 ## Tudo junto (estou validando para ver se não perdi informação)
 Épico | User Story | Prioridade

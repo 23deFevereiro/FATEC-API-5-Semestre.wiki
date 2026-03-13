@@ -31,21 +31,6 @@ Rank | Prioridade | Task Técnica | Story Points | Sprint
 4 | 🔴 Alta | Criar estrutura inicial das tabelas no banco de dados para armazenar os dados dos CSV | - | 1
 5 | 🔴 Alta | Implementar script de importação dos arquivos CSV para popular o banco de dados | - | 1
 6 | 🟡 Média | Implementar tratamento e normalização de dados durante a importação (datas, valores, ids) | - | 1
-7 | 🔴 Alta | Modelar relacionamentos entre entidades do banco para permitir consultas analíticas | - | 1
-8 | 🔴 Alta | Implementar consultas SQL para cálculo de horas trabalhadas por usuário e projeto | - | 1
-9 | 🔴 Alta | Implementar consultas SQL para cálculo de custos por projeto | - | 1
-10 | 🔴 Alta | Criar endpoint da API para fornecer dados de horas por usuário | - | 1
-11 | 🔴 Alta | Criar endpoint da API para fornecer dados de horas por projeto | - | 1
-12 | 🔴 Alta | Criar endpoint da API para séries temporais de horas por projeto | - | 1
-13 | 🔴 Alta | Criar endpoint da API para séries temporais de custo por projeto | - | 1
-14 | 🔴 Alta | Implementar componentes de gráficos no frontend para visualização das métricas do projeto | - | 1
-15 | 🔴 Alta | Implementar filtro por status de projeto nos endpoints da API | - | 1
-16 | 🔴 Alta | Integrar filtros de status no frontend e atualizar gráficos dinamicamente | - | 1
-17 | 🟡 Média | Implementar consultas agregadas de horas por programa | - | 2
-18 | 🟡 Média | Implementar consultas agregadas de custos por programa | - | 2
-19 | 🟡 Média | Criar endpoints da API para fornecer métricas agregadas por programa | - | 2
-20 | 🟡 Média | Implementar novos gráficos no frontend para visualização de métricas por programa | - | 2
-21 | 🟡 Média | Ajustar consultas e endpoints para melhorar performance das análises | - | 2
 22 | 🟢 Baixa | Documentar arquitetura do sistema e estrutura do banco de dados | - | 3
 23 | 🟢 Baixa | Documentar endpoints da API e fluxo de dados do sistema | - | 3
 24 | 🟢 Baixa | Realizar testes de integração entre banco, backend e frontend | - | 3

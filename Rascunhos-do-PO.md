@@ -16,21 +16,26 @@ EP1 | US03 – Configuração do banco de dados - Como desenvolvedor quero confi
 EP2 | US04 – Estruturar tabelas do banco - Como engenheiro de dados quero criar tabelas para as entidades para armazenar os dados provenientes dos CSV | Alta
 EP2 | US05 – Implementar script de importação CSV - Como desenvolvedor quero criar um script para importar os CSV fornecidos pelo cliente para popular o banco de dados com os dados iniciais | Alta
 EP2 | US06 – Tratar inconsistências de dados - Como sistema quero normalizar campos como datas, valores e identificadores para garantir consistência nas análises | Média
-EP3 | US07 – Modelar relações entre entidades - Como engenheiro de dados quero relacionar entidades para permitir análises multidimensionais | Alta
+EP3 | US07 – Modelar relacionamentos entre entidades do banco de dados - Como engenheiro de dados quero relacionar entidades para permitir análises multidimensionais | Alta
 EP3 | US08 – Criar consultas agregadas de horas trabalhadas - Como gestor de projeto quero calcular o total de horas trabalhadas por usuário e por projeto para acompanhar o esforço de desenvolvimento | Alta
 EP3 | US09 – Criar consultas agregadas de custos - Como gestor financeiro quero calcular o custo total por projeto com base nas compras realizadas para avaliar o impacto financeiro dos projetos | Alta
-EP4 | US10 – API para horas por usuário - Como frontend quero acessar um endpoint com horas totais por usuário em cada projeto para exibir o gráfico de horas trabalhadas | Alta
-EP4 | US11 – API para horas por projeto - Como frontend quero acessar dados agregados de horas por projeto para exibir gráficos comparativos entre projetos | Alta
-EP4 | US12 – API para custo por projeto - Como frontend quero acessar dados agregados de custo por projeto para exibir gráficos de custo ao longo do tempo | Alta
-EP4 | US13 – API para evolução temporal - Como frontend quero consultar séries temporais de horas e custos para gerar gráficos de evolução temporal | Média
-EP5 | US14 – Gráfico de horas por usuário - Como gestor de projeto quero visualizar um gráfico de barras com horas trabalhadas por usuário para entender a distribuição de esforço da equipe | Alta
-EP5 | US15 – Gráfico de horas por projeto - Como gestor quero visualizar um gráfico de barras com horas trabalhadas por projeto para comparar esforço entre projetos | Alta
-EP5 | US16 – Gráfico multi-linha de evolução de horas - Como gestor quero visualizar a evolução de horas trabalhadas por projeto ao longo do tempo para identificar tendências | Média
-EP5 | US17 – Gráfico multi-linha de evolução de custos - Como gestor financeiro quero visualizar a evolução de custos por projeto ao longo do tempo para acompanhar crescimento de gastos | Média
-EP6 | US18 – Filtro por status de projeto - Como usuário do dashboard quero filtrar os gráficos pelo status do projeto para analisar diferentes cenários | Média
-EP6 | US19 – Atualização dinâmica dos gráficos - Como usuário quero que os gráficos sejam atualizados automaticamente ao aplicar filtros para explorar os dados de forma interativa | Média
-EP7 | US20 – Documentação da arquitetura - Como equipe do projeto quero documentar arquitetura, modelo de dados e endpoints da API para facilitar manutenção e apresentação do sistema | Baixa
-EP7 | US21 – Testes de integração do sistema - Como equipe quero validar ingestão, consultas e visualização dos dados para garantir funcionamento correto da solução | Baixa
+EP3 | US10 – Criar consultas agregadas por programa - Como gestor quero consolidar horas e custos por programa para permitir análises em nível estratégico | Média
+EP4 | US11 – API para horas por usuário - Como frontend quero acessar um endpoint com horas totais por usuário em cada projeto para exibir o gráfico de horas trabalhadas | Alta
+EP4 | US12 – API para horas por projeto - Como frontend quero acessar dados agregados de horas por projeto para exibir gráficos comparativos entre projetos | Alta
+EP4 | US13 – API para evolução temporal de horas - Como frontend quero consultar séries temporais de horas por projeto para gerar gráficos de evolução temporal | Média
+EP4 | US14 – API para evolução temporal de custos - Como frontend quero consultar séries temporais de custo por projeto para gerar gráficos de evolução de gastos | Alta
+EP4 | US15 – API para métricas por programa - Como frontend quero acessar dados agregados de horas e custos por programa para gerar análises estratégicas | Média
+EP5 | US16 – Gráfico de barras de horas por usuário - Como gestor de projeto quero visualizar um gráfico de barras com horas trabalhadas por usuário para entender a distribuição de esforço da equipe | Alta
+EP5 | US17 – Gráfico de barras de horas por projeto - Como gestor quero visualizar um gráfico de barras com horas trabalhadas por projeto para comparar esforço entre projetos | Alta
+EP5 | US18 – Gráfico multi-linha de evolução de horas por projeto - Como gestor quero visualizar a evolução de horas trabalhadas por projeto ao longo do tempo | Alta
+EP5 | US19 – Gráfico multi-linha de evolução de custos por projeto - Como gestor financeiro quero visualizar a evolução de custos por projeto ao longo do tempo | Alta
+EP5 | US20 – Gráfico multi-linha de evolução de horas por programa - Como gestor quero visualizar a evolução de horas trabalhadas por programa ao longo do tempo | Média
+EP5 | US21 – Gráfico multi-linha de evolução de custos por programa - Como gestor financeiro quero visualizar a evolução de custos por programa ao longo do tempo | Média
+EP5 | US22 – Gráfico de barras de horas por programa - Como gestor quero visualizar um gráfico de barras com horas trabalhadas por programa | Média
+EP6 | US23 – Filtro por status de projeto - Como usuário do dashboard quero filtrar os gráficos pelo status do projeto para analisar diferentes cenários | Alta
+EP6 | US24 – Atualização dinâmica dos gráficos - Como usuário quero que os gráficos sejam atualizados automaticamente ao aplicar filtros para explorar os dados de forma interativa | Média
+EP7 | US25 – Documentação da arquitetura - Como equipe do projeto quero documentar arquitetura, modelo de dados e endpoints da API para facilitar manutenção e apresentação do sistema | Baixa
+EP7 | US26 – Testes de integração do sistema - Como equipe quero validar ingestão, consultas e visualização dos dados para garantir funcionamento correto da solução | Baixa
 
 ## Sprints
 ### Sprint 1

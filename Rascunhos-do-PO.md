@@ -14,10 +14,10 @@ Rank | Prioridade | User Story | Story Points | Sprint | Requisito do Cliente
 2 | 🔴 Alta | Como gestor, quero visualizar informações de cada projeto através da aplicação de filtro | 3 | 1 | RF02/RF11/RF12
 3 | 🔴 Alta | Como gestor, quero visualizar a evolução de horas trabalhadas por projeto ao longo do tempo em um gráfico multi-linha para acompanhar o progresso das atividades | 8 | 1 | RF05/RF08/RF12
 4 | 🔴 Alta | Como gestor, quero visualizar a evolução de custos por projeto ao longo do tempo em um gráfico multi-linha para acompanhar o crescimento dos gastos | 8 | 1 | RF06/RF09/RF12
-5 | 🟡 Média | Como gestor, quero visualizar a evolução de horas trabalhadas por programa ao longo do tempo para acompanhar o esforço agregado em nível estratégico | - | 2 | RF05/RF10/RF12
-6 | 🟡 Média | Como gestor, quero visualizar a evolução de custos por programa ao longo do tempo para analisar o comportamento financeiro dos programas | - | 2 | RF06/RF10/RF12
-7 | 🟡 Média | Como gestor, quero visualizar um gráfico de barras com horas trabalhadas por programa para comparar o esforço entre diferentes programas | - | 2 | RF05/RF10
-8 | 🟡 Média | Como gestor, quero calcular o custo total por projeto com base nas compras realizadas para avaliar o impacto financeiro dos projetos | 3 | 1 | RF02/RF06/RF12
+5 | 🔴 Alta | Como gestor, quero calcular o custo total por projeto com base nas compras realizadas para avaliar o impacto financeiro dos projetos | 3 | 1 | RF02/RF06/RF12
+6 | 🟡 Média | Como gestor, quero visualizar a evolução de horas trabalhadas por programa ao longo do tempo para acompanhar o esforço agregado em nível estratégico | - | 2 | RF05/RF10/RF12
+7 | 🟡 Média | Como gestor, quero visualizar a evolução de custos por programa ao longo do tempo para analisar o comportamento financeiro dos programas | - | 2 | RF06/RF10/RF12
+8 | 🟡 Média | Como gestor, quero visualizar um gráfico de barras com horas trabalhadas por programa para comparar o esforço entre diferentes programas | - | 2 | RF05/RF10
 9 | 🟡 Média | Como gestor, quero consolidar horas e custos por programa para permitir análises estratégicas entre diferentes programas da organização | - | 2 | RF05/RF06/RF10/RF14
 
 ## Technical Stories

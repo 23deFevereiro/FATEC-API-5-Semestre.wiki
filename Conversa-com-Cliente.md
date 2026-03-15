@@ -25,6 +25,7 @@ Resposta: Verifique o arquivo que foi disponibilizado na apresentação e veja s
 ### 4. Qual a expectativa de uso do produto? Quantas pessoas por hora, dia e mês? Horários de pico são previstos/conhecidos?
 
 Resposta: este sistema é utilizado a principio apenas para a gerência, não precisa se preocupar com escalabilidade neste momento do processo.
+
 Resposta2 (correção do cliente):
 Volumes esperados:
 - On‑prem Microsoft: ~100 (mês1) → concorrência estimada ~5–10 simultâneos; ~2.000 (mês12) → ~20–50; ~10.000 (mês18) → ~200.

@@ -10,10 +10,10 @@
 ## User Stories
 Rank | Prioridade | User Story | Story Points | Sprint | Requisito do Cliente
 -- | -- | -- | -- | -- | --
-1 | 🔴 Alta | Como gestor de projeto, quero visualizar um gráfico de barras com horas trabalhadas por funcionário para entender a distribuição de esforço da equipe separardos por projeto (eixo x funcionários agrupado por projeto. eixo y horas trabalhadas. pode ter funcionário repetido no eixo x - colocar filtros na descrição) | - | 1 | RF05/RF07/RF12
-2 | 🔴 Alta | Como gestor, quero visualizar informações de cada projeto através da aplicação de filtro (tabela de funcionários do projeto; tabela de materiais - custo, quantidade, etc;) | - | 1 | RF02/RF11/RF12
-3 | 🔴 Alta | Como gestor, quero visualizar a evolução de horas trabalhadas por projeto ao longo do tempo em um gráfico multi-linha para acompanhar o progresso das atividades (Burnup - como o projeto está evoluindo - colocar filtros na descrição) | - | 1 | RF05/RF08/RF12
-4 | 🔴 Alta | Como gestor financeiro, quero visualizar a evolução de custos por projeto ao longo do tempo em um gráfico multi-linha para acompanhar o crescimento dos gastos (Burnup - eixo y é custo - colocar filtros na descrição) | - | 1 | RF06/RF09/RF12
+1 | 🔴 Alta | Como gestor de projeto, quero visualizar um gráfico de barras com horas trabalhadas por funcionário para entender a distribuição de esforço da equipe separardos por projeto | - | 1 | RF05/RF07/RF12
+2 | 🔴 Alta | Como gestor, quero visualizar informações de cada projeto através da aplicação de filtro | - | 1 | RF02/RF11/RF12
+3 | 🔴 Alta | Como gestor, quero visualizar a evolução de horas trabalhadas por projeto ao longo do tempo em um gráfico multi-linha para acompanhar o progresso das atividades | - | 1 | RF05/RF08/RF12
+4 | 🔴 Alta | Como gestor financeiro, quero visualizar a evolução de custos por projeto ao longo do tempo em um gráfico multi-linha para acompanhar o crescimento dos gastos | - | 1 | RF06/RF09/RF12
 5 | 🟡 Média | Como gestor, quero visualizar a evolução de horas trabalhadas por programa ao longo do tempo para acompanhar o esforço agregado em nível estratégico | - | 2 | RF05/RF10/RF12
 6 | 🟡 Média | Como gestor financeiro, quero visualizar a evolução de custos por programa ao longo do tempo para analisar o comportamento financeiro dos programas | - | 2 | RF06/RF10/RF12
 7 | 🟡 Média | Como gestor, quero visualizar um gráfico de barras com horas trabalhadas por programa para comparar o esforço entre diferentes programas | - | 2 | RF05/RF10

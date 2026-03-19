@@ -113,10 +113,9 @@ Parabéns ao time pela proposta.
 
 ---
 
-### 11. Boa noite, Thiago. Recebemos o novo excel que você enviou, mas ainda vimos algumas inconsistências. Conversei com a professora Juliana (P2) e alinhamos que a princípio vamos seguir com algumas soluções que o time pensou, pois está travando nossas tarefas.
-Caso precise que a gente resolva utilizando outra regra, favor nos informar.
+### 11. Boa noite, Thiago. Recebemos o novo excel que você enviou, mas ainda vimos algumas inconsistências. Conversei com a professora Juliana (P2) e alinhamos que a princípio vamos seguir com algumas soluções que o time pensou, pois está travando nossas tarefas. Caso precise que a gente resolva utilizando outra regra, favor nos informar.
 
- Conflito de responsáveis por tarefas
+1. Conflito de responsáveis por tarefas
 Na tabela "tempo_tarefas", o engenheiro 1 está registrado como responsável pela tarefa_id 86, mas na tabela "tarefas_projeto "essa mesma tarefa está associada ao engenheiro 3.
  Solução que o cliente passou: Regra inicial: sempre considerar os dados presentes em "tarefas_projeto" como fonte de verdade.
 2. Status de programas inconsistentes - Alguns programas já encerrados possuem projetos e tarefas em status "Planejamento", "Em desenvolvimento" ou "Em testes".
@@ -150,7 +149,7 @@ No mais, sigam com as soluções que definiram com a professora. Se surgirem nov
 
 ---
 
-12. Obrigado, Thiago.
+### 12. Obrigado, Thiago.
 Queria saber um pouco mais sobre a infra agora. Estamos definindo algumas questões sobre o deploy da aplicação, e precisamos dessas respostas para definir nossa arquitetura:
 
 1) Qual é o sistema operacional que será disponibilizado? Quais são os recursos que teremos em mãos? E se tratando da carga mencionada, o melhor cenário é termos uma máquina para o banco de dados e outra para a aplicação?

@@ -40,11 +40,13 @@ Sugiro confirmar os requisitos com seu professor de DEVOPs para q  a escalabilid
 
 Resposta: Jornada 8h/dia regime 5x2
 
-### 6. Vimos que temos dados discrepantes, como na tabela "tempo_tarefas" o eng. 1 é responsável pela tarefa_id 86, mas ao olhar "tarefas_projeto", a tarefa de id 86 está associada ao eng. 3. As discrepâncias são esperadas ou foi um erro da base de dados? Como devemos fazer a tratativa desses casos?
-
 ---
 
+### 6. Vimos que temos dados discrepantes, como na tabela "tempo_tarefas" o eng. 1 é responsável pela tarefa_id 86, mas ao olhar "tarefas_projeto", a tarefa de id 86 está associada ao eng. 3. As discrepâncias são esperadas ou foi um erro da base de dados? Como devemos fazer a tratativa desses casos?
+
 Resposta: Foi um erro da base de dados, pode associar a tarefa 86 ao eng. 3.... Caso haja outros conflitos, leve sempre em consideração os dados presente em tarefas_projeto.
+
+---
 
 ### 7. Vocês tem alguma estrutura pronta para fazermos deploy do banco em nuvem?
 

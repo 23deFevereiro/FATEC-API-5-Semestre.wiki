@@ -156,7 +156,7 @@ Queria saber um pouco mais sobre a infra agora. Estamos definindo algumas quest�
 2) Docker está disponível para executar a aplicação?
 3) Os servidores têm acesso à internet, ou são completamente isolados da rede externa?
 
-Resposta: A
+Resposta: Aguardando
 
 ---
 
@@ -165,7 +165,7 @@ O item 2 acredito que faça sentido a correção sem precisar validar com você,
 
 [pdf](https://drive.google.com/file/d/18R-XiIxbm0eM0ckbkGn1HJfxTahYxbk7/view?usp=drive_link)
 
-Resposta: A
+Resposta: Aguardando
 
 ---
 
@@ -173,6 +173,15 @@ Resposta: A
 1. O "empenho" dos materiais seria a quantidade usada do material desde o início do projeto, certo?
 2. A quantidade de materiais em estoque não precisa ser subtraída da quantidade do que foi "empenhada", certo? Se na tabela fornecida eu tenho 100 materiais de id "1" em estoque e 50 desse mesmo material "empenhado", não significa que tenho 50 em estoque, correto? Significa que o total é 150 (100 em estoque e 50 utilizados). Tive o entendimento correto?
 
-Resposta: A
+Resposta: Aguardando
+
+---
+
+### 15. E precisava validar qual seria uma faixa aceitável para cada nível de "ação" nessa tabela, da sprint 2.
+Considerei um cálculo de "desvio" como sendo  |(horas_realizadas - horas_estimadas) / horas_estimadas| × 100
+A princípio pensei em "Manter funcionamento" para um desvio menor ou igual a 5%, "Monitorar" para desvio entre 5% e 15%, e "Revisar urgentemente o projeto para desvios acima de 15%.
+O que acha?
+
+Resposta: Aguardando
 
 ---

@@ -165,8 +165,14 @@ O item 2 acredito que faça sentido a correção sem precisar validar com você,
 
 [pdf](https://drive.google.com/file/d/18R-XiIxbm0eM0ckbkGn1HJfxTahYxbk7/view?usp=drive_link)
 
+Resposta: A
+
 ---
 
 ### 14. Também estou elaborando o cálculo dos materiais críticos, mas vi que posso ter tido uma interpretação errada dos dados. Pode me confirmar se entendi certo para validar se é realmente possível identificar os materiais críticos?
 1. O "empenho" dos materiais seria a quantidade usada do material desde o início do projeto, certo?
 2. A quantidade de materiais em estoque não precisa ser subtraída da quantidade do que foi "empenhada", certo? Se na tabela fornecida eu tenho 100 materiais de id "1" em estoque e 50 desse mesmo material "empenhado", não significa que tenho 50 em estoque, correto? Significa que o total é 150 (100 em estoque e 50 utilizados). Tive o entendimento correto?
+
+Resposta: A
+
+---

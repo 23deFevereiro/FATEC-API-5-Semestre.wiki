@@ -17,7 +17,7 @@ Período: 3/9/2026 a 4/5/2026
 
 ## 📝 Resumo de Infrações na Sprint
 
-- **3/22/2026** - João Paulista: Falta na daily online (+5 pts)
+- **20/03/2026** - João Paulista: Falta na daily online (+5 pts)
 
 
 *Gerado automaticamente pelo [Scrum Warden](https://scrum-warden.davisoares.com.br).*

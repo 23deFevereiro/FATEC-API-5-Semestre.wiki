@@ -185,3 +185,10 @@ O que acha?
 Resposta: Aguardando
 
 ---
+
+### 16. Mais um ponto para validação:
+Para o gráfico de depleção de material da view de "Planejamento", eu reparei que os dados possuem apenas um registro de empenho, dessa forma o gráfico ficaria uma linha horizontal, com uma única queda. Pensei em fazer um cálculo de "consumo diário", baseado no "empenho_materiais" / (data_empenho do "empenho_materiais" - data_inicio do "projetos" e dessa forma o gráfico fica visualmente melhor. O que acha?
+
+Resposta: Aguardando
+
+---

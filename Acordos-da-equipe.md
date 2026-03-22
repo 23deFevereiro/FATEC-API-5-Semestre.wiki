@@ -1,5 +1,3 @@
-# Critérios de permanência
-
 # **Acordos de Equipe: Critérios de Permanência e Engajamento**
 
 Este documento estabelece as regras de convivência, responsabilidades e as consequências para o descumprimento das obrigações durante as Sprints do projeto.

@@ -1,3 +1,5 @@
+![WhatsApp Image 2026-03-24 at 21 40 10](https://github.com/user-attachments/assets/a8e4093c-14fd-484a-89af-b10af3e9abc4)
+
 ## Épicos
 - EP1. Configuração da arquitetura do sistema
 - EP2. Importação inicial de dados (CSV → banco)

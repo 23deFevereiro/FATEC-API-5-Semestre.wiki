@@ -1,4 +1,4 @@
-# Descrição do Modelo Dimensional de Projetos
+# Descrição do Modelo Dimensional de Projetos (Em andamento)
 
 Este modelo utiliza o esquema **Estrela (Star Schema)** , otimizado para análises de desempenho e custos, com foco na imutabilidade dos registros de transação (`Fato_Projeto`) e na captura do estado do projeto ao longo do tempo, considerando tanto horas trabalhadas quanto materiais empenhados.
 
@@ -81,4 +81,15 @@ A carga da **Fato Projeto** combina as dimensões e realiza a agregação dos ev
 - Fornecedor (`Dim_Fornecedor`)
 - Tempo (`Dim_Tempo`)
 
-### **Cálculo de Horas Trabalhadas**
+---
+
+### ⚙️ Benefícios do Snowflake neste Modelo
+
+| Benefício | Descrição |
+|-----------|-----------|
+| Simplicidade das consultas | Poucos JOINS entre tabelas, facilitando a escrita de queries |
+| Desempenho analítico | Índices estratégicos e tabela fato enxuta para agregações rápidas |
+| Facilidade de entendimento | Estrutura intuitiva para negócio, facilitando manutenção |
+| Escalabilidade | Suporta até milhões de registros na tabela fato |
+| Suporte a drill-down | Filtros por tempo, projeto, fornecedor funcionam perfeitamente |
+| Rastreabilidade | Campo origem_id permite rastrear dados até as tabelas fonte |

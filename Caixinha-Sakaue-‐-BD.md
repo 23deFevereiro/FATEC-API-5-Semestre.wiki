@@ -2,7 +2,7 @@
 
 Este modelo utiliza o esquema **Estrela (Star Schema)** , otimizado para análises de desempenho e custos, com foco na imutabilidade dos registros de transação (`Fato_Projeto`) e na captura do estado do projeto ao longo do tempo, considerando tanto horas trabalhadas quanto materiais empenhados.
 
-![alt text](../assets/modelo_estrela.png)
+<img width="587" height="432" alt="image" src="https://github.com/user-attachments/assets/6ae3cadb-3d68-442d-a204-89cec09cdb3e" />
 
 ---
 

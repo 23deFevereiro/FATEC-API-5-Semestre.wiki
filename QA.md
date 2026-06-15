@@ -1,0 +1,1 @@
+Documentação descrevendo a atuação do QA
